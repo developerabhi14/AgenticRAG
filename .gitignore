@@ -1,0 +1,8 @@
+*.env
+.env
+chroma_db
+chroma_db/*
+myvenv
+myvenv/*
+.history
+.history

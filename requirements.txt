@@ -1,0 +1,9 @@
+langgraph 
+langchain 
+langchain-community 
+langchain-groq 
+chromadb 
+sentence-transformers
+langchain_text_splitters
+langchain-huggingface
+langchain_chroma
